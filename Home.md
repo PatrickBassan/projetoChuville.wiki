@@ -25,81 +25,83 @@
       - [Pacote 3](#Pacote-3)
 
 ## Motivação do Projeto
+Possuímos hoje na cidade de Joinville vários casos de alagamentos causado por fortes chuvas. Os alagamentos, bloqueiam acesso a ruas, o que impede a locomoção de diversas pessoas, assim como invade residências, danificando mobílias. Acredito que a implantação de um sistema capaz de predizer quando esses alagamentos irão ocorrer, poderá ajudar os cidadãos a se preparar com antecedência para esses casos, assim reduzindo o prejuízo em diversas residências.
 
 ## Arquitetura do Projeto
 
 ### Objetivo
-Desenvolvimento de uma solução para análise estatística de jogos da loterias da Caixa Econômica Federal.
-
+O objetivo da aplicação é facilitar o monitoramento e prevenção contra alagamentos, utilizando sensores de profundidade em rios em conjunto com arduino.
 
 ### Escopo
-A aplicação irá possibilitar o cadastro de cartelas para que sejam analisadas e conferidas automaticamente através do próprio sistema.
-A análise irá permitir visualizar quantas vezes cada número foi sorteado, quantas vezes a cartela recebeu premiações entre outros dados.
-Na parte de gestão temos a possibilidade de cadastrar, editar e excluir cartelas, assim como conferir os resultados de sorteios automaticamente.
-A aplicação será em plataforma web (responsivo para mobile e tablet) e os resultados de sorteios serão coletados direto do site da CAIXA utilizando um scrapper.
+A aplicação irá prever a possibilidade de alagamento em rios onde será instalada. Para isso, ela utilizará uma placa de Arduino junto de sensores de profundidade para medir a profundidade do rio. Também será coletado dados de outros fatores que afetam a probabilidade de alagamentos através do uso de API’s. Todos esses dados serão usados em técnicas de aprendizagem de máquina para prever a probabilidade de alagamentos. Para consulta dos resultados de previsão, será disponibilizado uma página web para consultar a previsão de um horário específico com base num determinado CEP. Também será possível ser notificado via mobile através do aplicativo Telegram.
 
 ### Requisitos
 
-#### Requisitos Funcionais
-- O sistema deve permitir o cadastro, edição e exclusão de cartelas de jogos.
-- O sistema deve permitir a conferência automática de resultados com base nas cartelas cadastradas.
-- O sistema deve fornecer dados estatísticos das cartelas cadastradas, tais como: quantidade de vezes que determinado número foi sorteado e histórico de quantidade de acertos obtidos com uma cartela.
-- O sistema deve atualizar sua base de resultados de jogos automaticamente, independente de ação do usuário.
-- O sistema deve fornecer recomendações de combinações.
+#### Requisitos funcionais
+- O sistema deve realizar a medição do nível da água do rio;
+- O sistema deve buscar dados atmosféricos;
+- O sistema deve permitir armazenar os seguintes dados: nível de água, data e hora da medição, precipitação de chuva em um servidor na rede;
+- O sistema deve monitorar o nível de água do rio e notificar irregularidades;
+- O sistema tem que realizar a predição diária de probabilidade de alagamento;
+- O sistema tem que notificar a probabilidade do alagamento;
+- Dado um horário e CEP, o sistema deve permitir a consulta de probabilidade de alagamento.
 
-#### Requisitos Não-Funcionais
-- O sistema deve rodar em plataforma web, com responsividade para mobile e tablet.
-- O sistema deve possuir respostas rápidas e utilização fácil e intuitiva.
-- O sistema deve armazenar os dados em cloud.
-- O sistema deve ter um alto nível de confiabilidade.
+#### Requisitos não-funcionais
+- O sistema deve rodar em plataforma web, com responsividade para mobile e tablet;
+- O sistema deve possuir respostas rápidas e utilização fácil e intuitiva;
+- O sistema deve armazenar os dados em cloud;
+- O sistema deve ter um alto nível de confiabilidade;
+- O sistema deve ser compatível com as versões mais recentes do Telegram;
+- O sistema deve utilizar técnicas de aprendizagem de máquina;
+- Os dados essências serão processados localmente (fog computing);
+- O sistema deve usar uma placa de arduíno junto de sensores de nível de água e uma placa de rede.
 
 ### Contexto
 <table>
   <tr>
     <th>Público Alvo</th>
-    <td>Apostadores de jogos das loterias, sendo esse um grupo composto principalmente por homens na faixa etária de 30 a 64 anos.</td>
+    <td>cidadãos de Joinville, sendo o foco desse grupo aqueles que tem seu dia a dia afetado por alagamentos.</td>
   </tr>
   <tr>
     <th>Nível de Conhecimento do Usuário</th>
-    <td>Conhecimento básico quanto ao uso de páginas web é requerido para utilizar a aplicação. Conhecimento básico de probabilidade e estatística é opcional, para facilitar o entendimento dos dados estatísticos fornecidos pela aplicação.</td>
+    <td>Conhecimento básico quanto ao uso de páginas web é requerido para utilizar a aplicação.</td>
   </tr>
   <tr>
     <th>Estabilidade dos Serviços</th>
-    <td>Inicialmente, a aplicação será liberada para um pequeno grupo de testers, portanto não será necessário suportar uma alta carga de usuários. O scrapper (módulo responsável por recuperar os resultados do site da Caixa Federal) deve ter um alto nível de confiabilidade e deve ser desenvolvido de modo que em casos de falha na recuperação de dados da CAIXA, não insira registros inconsistentes com a realidade.</td>
+    <td>Inicialmente, a aplicação será liberada para um pequeno grupo de testers, portanto não será necessário suportar uma alta carga de usuários. No entanto, os serviços da aplicação devem sempre estar disponíveis para consulta.</td>
   </tr>
   <tr>
     <th>Nível de Uso</th>
-    <td>Como apostadores não costumam realizar muitas apostas num único dia, espera-se um baixo nível de requisições por dia, com um aumento de uso nos dias de sorteio de novos jogos.</td>
+    <td>Espera-se um baixo nível de requisições por dia, considerando que não há necessidade de realizar as consultas mais de uma vez no dia.</td>
   </tr>
   <tr>
     <th>Tempo de Resposta</th>
-    <td>No geral o site deve ter um tempo de resposta rápido. Não deve demorar mais do que 5 segundos para conferência de resultados de uma cartela específica. Análises estatística devem levar no máximo 30 segundos. Enquanto cadastros e edições cartelas, não devem ultrapassar 1 minuto para salvar as alterações.</td>
+    <td>No geral o site deve ter um tempo de resposta rápido. Não deve demorar mais do que 10 segundos para conferência de probabilidade de alagamento. Alertas a respeito do nível de rio e probabilidade de alagamentos devem ser disparados o mais cedo possível.</td>
   </tr>
   <tr>
     <th>Plataforma</th>
-    <td>Plataforma web com responsividade para mobile e tablet.</td>
+    <td>Plataforma web com responsividade para mobile e tablet, assim como compatibilidade com o Telegram.</td>
   </tr>
 </table>
 
 ### Restrições
 Não faz parte do projeto:
-- Prever resultados dos sorteios.
-- Realizar as apostas através da aplicação.
-- Gerenciar sorteios que não sejam da Loteria da Caixa Federal.
+- Realizar previsão meteorológica.
+- Controlar o nível de água no rio.
 
 #### Diagrama C4
 
 ##### Geral
-![genal](https://github.com/PatrickBassan/projetoLotecator/blob/main/docs/imgs/c4-level1.png?raw=true)
+`W.I.P`
 
 ##### Containers
-![containers](https://github.com/PatrickBassan/projetoLotecator/blob/main/docs/imgs/c4-level2.png?raw=true)
+`W.I.P`
 
 ### Trade-Offs
 Para a aplicação, serão priorizados os seguintes pontos:
-- Confiabilidade: O ponto mais importante, pois ao salvar resultados de jogos utilizando o scrapper e/ou conferir resultados das cartelas salvas no sistema, um único número errado irá prejudicar o usuário. 
+- Confiabilidade:. 
 - Usabilidade: Devido ao público alvo abrangente, o uso da aplicação deve ser intuitivo.
-- Eficiência: Como não serão usados dados complexos nas conferências de resultados e análises, a aplicação deve ter um tempo de resposta rápido.
+- Eficiência: Consultas e notificações não devem ser demoradas.
 
 ## Modelagem dos Dados
 `W.I.P.`
@@ -119,14 +121,11 @@ Antes de abrir uma issue, verifique se já não existe uma aberta para o seu pro
 Para entrega do projeto, foram criados 3 pacotes contendo as funcionalidades que mais agregam valor ao sistema. Abaixo estão descritos os conteúdos de cada pacote junto das datas de entrega, sendo possível também verificar através do Kanban Board, filtrando as tarefas pela label 'Pacote X', sendo X o número do pacote desejado.
 
 #### Pacote 1
-- [Como usuário, eu gostaria que os resultados de sorteios fossem atualizados automaticamente, para me fornecer comodidade.](https://github.com/PatrickBassan/projetoLotecator/issues/4)
+- 
 - Data de entrega: 29/09/2023
 #### Pacote 2
-- [Como usuário, eu gostaria de poder conferir meus acertos automaticamente, para que eu possa economizar tempo conferindo os resultados.](https://github.com/PatrickBassan/projetoLotecator/issues/5)
-- [Como usuário, eu gostaria de gerenciar as cartelas de jogos, para permitir a correção automática.](https://github.com/PatrickBassan/projetoLotecator/issues/6)
+- 
 - Data de entrega: 27/10/2023
 #### Pacote 3
-- [Como usuário, eu gostaria de poder consultar quantas vezes cada número foi sorteado, para que possa descobrir quais são os números mais sorteados.](https://github.com/PatrickBassan/projetoLotecator/issues/7)
-- [Como usuário, eu gostaria de consultar quantas vezes minha cartela foi sorteada, para ter uma noção das chances do resultado se repetir.](https://github.com/PatrickBassan/projetoLotecator/issues/8)
-- [Como usuário, eu gostaria de cadastrar diferentes combinações de cartelas, para que eu possa avaliar quais apostas efetuar.](https://github.com/PatrickBassan/projetoLotecator/issues/9)
+- 
 - Data de entrega: 01/12/2023
