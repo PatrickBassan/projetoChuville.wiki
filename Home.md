@@ -92,10 +92,11 @@ Não faz parte do projeto:
 #### Diagrama C4
 
 ##### Geral
-`W.I.P`
+![c4-1](https://github.com/PatrickBassan/projetoChuville/assets/61787168/e8a5813c-5dc3-4f27-85b6-e992e9d56d10)
 
 ##### Containers
-`W.I.P`
+![c4-2](https://github.com/PatrickBassan/projetoChuville/assets/61787168/6a098c36-ece8-4455-8f0e-4cfbc93bfa42)
+
 
 ### Trade-Offs
 Para a aplicação, serão priorizados os seguintes pontos:
