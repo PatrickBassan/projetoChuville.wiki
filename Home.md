@@ -15,9 +15,11 @@
       - [Containers](#Containers)
    - [Trade-Offs](#Trade-Offs)
 1. [Modelagem de Dados](#Modelagem-de-Dados)
-   - W.I.P.
+   - [Diagrama UML](#Diagrama-UML)
+   - [Diagrama de fluxo/atividade](#Diagrama-de-fluxo/atividade)
+   - [Diagrama de Arquitetura](#Diagrama-de-Arquitetura)
 1. [Metodologia de Organização de Tarefas](#Metodologia-de-Organização-de-Tarefas)
-   - [Board](#Board)
+   - [Kanban Board](#Kanban-Board)
    - [Abertura de Issues](#Abertura-de-Issues)
    - [Feature Driven Development](#Feature-Driven-Development)
       - [Pacote 1](#Pacote-1)
@@ -25,7 +27,9 @@
       - [Pacote 3](#Pacote-3)
 
 ## Motivação do Projeto
-Possuímos hoje na cidade de Joinville vários casos de alagamentos causado por fortes chuvas. Os alagamentos, bloqueiam acesso a ruas, o que impede a locomoção de diversas pessoas, assim como invade residências, danificando mobílias. Acredito que a implantação de um sistema capaz de predizer quando esses alagamentos irão ocorrer, poderá ajudar os cidadãos a se preparar com antecedência para esses casos, assim reduzindo o prejuízo em diversas residências.
+Atualmente, a cidade de Joinville enfrenta um desafio significativo relacionado a alagamentos provocados por chuvas intensas. Esses incidentes não apenas bloqueiam o acesso às ruas, causando sérios transtornos na mobilidade da população, mas também invadem residências, resultando em danos materiais consideráveis.
+
+Nesse contexto, acredito que a implementação de um sistema de previsão de alagamentos pode desempenhar um papel crucial. Esse sistema teria a capacidade de antecipar a ocorrência desses eventos climáticos, permitindo que os cidadãos se preparem com antecedência. Isso, por sua vez, contribuiria significativamente para a redução dos prejuízos materiais nas residências da cidade, oferecendo maior segurança e tranquilidade aos moradores.
 
 ## Arquitetura do Projeto
 
@@ -33,7 +37,15 @@ Possuímos hoje na cidade de Joinville vários casos de alagamentos causado por 
 O objetivo da aplicação é facilitar o monitoramento e prevenção contra alagamentos, utilizando sensores de profundidade em rios em conjunto com arduino.
 
 ### Escopo
-A aplicação irá prever a possibilidade de alagamento em rios onde será instalada. Para isso, ela utilizará uma placa de Arduino junto de sensores de profundidade para medir a profundidade do rio. Também será coletado dados de outros fatores que afetam a probabilidade de alagamentos através do uso de API’s. Todos esses dados serão usados em técnicas de aprendizagem de máquina para prever a probabilidade de alagamentos. Para consulta dos resultados de previsão, será disponibilizado uma página web para consultar a previsão de um horário específico com base num determinado CEP. Também será possível ser notificado via mobile através do aplicativo Telegram.
+A aplicação terá a capacidade de antecipar a ocorrência de alagamentos em áreas próximas aos rios onde estiver instalada. Para realizar essa previsão, será empregada uma combinação de tecnologias avançadas.
+
+Inicialmente, com o uso de uma placa Arduino em conjunto com sensores de profundidade para monitorar de maneira precisa a altura do nível do rio. Além disso, serão coletados dados relevantes de diversos outros fatores que têm influência direta sobre a probabilidade de alagamentos, utilizando APIs específicas.
+
+Todos esses dados serão cuidadosamente processados e aplicados em técnicas de aprendizagem de máquina, com o objetivo de calcular de forma precisa a probabilidade de ocorrerem alagamentos em determinados momentos.
+
+Para fornecer acesso fácil às previsões, será fornecido uma página web que permitirá aos usuários consultar as previsões para horários específicos com base no código de endereçamento postal (CEP) de sua localização. Além disso, disponibilizaremos um aplicativo Telegram que enviará notificações em tempo real aos usuários, mantendo-os informados sobre as condições e riscos de alagamento em suas áreas.
+
+Essas medidas visam fornecer uma previsão mais precisa e acessível sobre alagamentos, ajudando a comunidade a se preparar de forma eficaz e, assim, reduzir os impactos negativos desses eventos.
 
 ### Requisitos
 
@@ -60,7 +72,7 @@ A aplicação irá prever a possibilidade de alagamento em rios onde será insta
 <table>
   <tr>
     <th>Público Alvo</th>
-    <td>cidadãos de Joinville, sendo o foco desse grupo aqueles que tem seu dia a dia afetado por alagamentos.</td>
+    <td>População de Joinville, sendo o foco desse grupo aqueles que tem seu dia a dia afetado por alagamentos.</td>
   </tr>
   <tr>
     <th>Nível de Conhecimento do Usuário</th>
@@ -68,11 +80,11 @@ A aplicação irá prever a possibilidade de alagamento em rios onde será insta
   </tr>
   <tr>
     <th>Estabilidade dos Serviços</th>
-    <td>Inicialmente, a aplicação será liberada para um pequeno grupo de testers, portanto não será necessário suportar uma alta carga de usuários. No entanto, os serviços da aplicação devem sempre estar disponíveis para consulta.</td>
+    <td>Inicialmente, a aplicação será liberada para um pequeno grupo de testers, portanto não será necessário suportar uma alta carga de usuários, no entanto deve existir uma preparação para um aumento de usuários após a liberação do sistema. Os serviços da aplicação devem sempre estar disponíveis para consulta.</td>
   </tr>
   <tr>
     <th>Nível de Uso</th>
-    <td>Espera-se um baixo nível de requisições por dia, considerando que não há necessidade de realizar as consultas mais de uma vez no dia.</td>
+    <td>Espera-se um baixo nível de requisições ao dia por usuário, considerando que não há necessidade de realizar as consultas mais de uma vez no dia. No entanto, espera-se um número elevado de usuários por dia após a fase de teste do sistema.</td>
   </tr>
   <tr>
     <th>Tempo de Resposta</th>
@@ -80,7 +92,7 @@ A aplicação irá prever a possibilidade de alagamento em rios onde será insta
   </tr>
   <tr>
     <th>Plataforma</th>
-    <td>Plataforma web com responsividade para mobile e tablet, assim como compatibilidade com o Telegram.</td>
+    <td>Plataforma web com responsividade para mobile e tablet, assim notificações via Telegram.</td>
   </tr>
 </table>
 
@@ -100,28 +112,32 @@ Não faz parte do projeto:
 
 ### Trade-Offs
 Para a aplicação, serão priorizados os seguintes pontos:
-- Confiabilidade:. 
-- Usabilidade: Devido ao público alvo abrangente, o uso da aplicação deve ser intuitivo.
-- Eficiência: Consultas e notificações não devem ser demoradas.
+- Confiabilidade: Implementaremos procedimentos para garantir que o sistema produza previsões consistentes e alinhadas com a realidade. Além disso, a capacidade de cancelar previsões e enviar alertas personalizados será um recurso importante para garantir a confiabilidade. 
+- Usabilidade: Dado o amplo público-alvo da aplicação, tornaremos a experiência do usuário o mais intuitiva e descomplicada possível. A interface será projetada de maneira a permitir que qualquer pessoa, independentemente do seu nível de habilidade tecnológica, possa utilizá-la com facilidade.
+- Funcionalidade: Como meta foi definido um nível mínimo de acurácia de 70% para as previsões geradas pela aplicação. Para alcançar essa meta, empregaremos técnicas avançadas de aprendizagem de máquina e validação de dados. Nosso compromisso com a funcionalidade significa que os usuários podem contar com previsões confiáveis e precisas para tomar decisões informadas e seguras em relação a alagamentos.
 
 ## Modelagem dos Dados
+### Diagrama UML
 ### Diagrama de fluxo/atividade
 ### Diagrama de Arquitetura
-### Diagrama UML
 
 ## Metodologia de Organização de Tarefas
 
-### Board
+### Kanban Board
 Para organização das tarefas do projeto, está sendo usado o Kanban Board integrado com o GitHub, ele encontra-se disponível no seguinte link:
 - https://github.com/users/PatrickBassan/projects/1
 
 ### Abertura de Issues
-Antes de abrir uma issue, verifique se já não existe uma aberta para o seu problema, podendo acrescentar informações extras caso seja o caso. Para abertura de novas issues não existe um formato definido, mas recomenda-se que utilize as labels disponíveis e descreva bem o problema, assim como a plataforma em que ocorreu. As labels 'N1', 'N2', 'N3' e 'Pacote' são destinadas para uso exclusivo do gestor do projeto e não devem ser utilizadas na abertura.
+Antes de criar uma nova issue, por favor, verifique se já existe uma semelhante em aberto para seu problema. Caso você tenha informações adicionais relevantes a serem incluídas, sinta-se à vontade para complementar a solicitação existente.
 
-É importante também acrescentar na descrição da issue quais os critérios de aceitação para defini-la como concluída.
+No caso da abertura de uma nova solicitação, não há um formato rígido a ser seguido, mas recomendamos que você utilize as etiquetas disponíveis e forneça uma descrição abrangente do problema, incluindo detalhes sobre a plataforma em que ele ocorreu.
+
+Por favor, evite o uso das etiquetas 'N1', 'N2', 'N3' e 'Pacote', uma vez que são exclusivas para uso do gestor do projeto e não devem ser aplicadas ao criar uma solicitação.
+
+Além disso, é fundamental que você inclua na descrição da solicitação os critérios de aceitação específicos que definirão quando ela será considerada concluída. Isso garantirá uma compreensão clara das expectativas e ajudará na avaliação adequada do progresso e da conclusão do trabalho.
 
 ### Feature Driven Development
-Para entrega do projeto, foram criados 3 pacotes contendo as funcionalidades que mais agregam valor ao sistema. Abaixo estão descritos os conteúdos de cada pacote junto das datas de entrega, sendo possível verificar também nas [milestones](https://github.com/PatrickBassan/projetoChuville/milestones) do projeto ou através do [Kanban Board](https://github.com/users/PatrickBassan/projects/1/views/1), filtrando as tarefas por uma das labels: Pacote 1, Pacote 2, Pacote 3.
+Para a entrega deste projeto, o trabalho foi organizado em três pacotes distintos, cada um contendo as funcionalidades que proporcionam o maior valor ao sistema. A seguir, apresento os detalhes de cada um desses pacotes, juntamente com suas datas previstas de entrega. Você também pode acompanhar o progresso do projeto nas [milestones](https://github.com/PatrickBassan/projetoChuville/milestones) ou utilizar o [Kanban Board](https://github.com/users/PatrickBassan/projects/1/views/1), filtrando as tarefas com base nas etiquetas: "Pacote 1", "Pacote 2" e "Pacote 3".
 
 #### [Pacote 1](https://github.com/PatrickBassan/projetoChuville/milestone/1)
 - [Documentação](https://github.com/PatrickBassan/projetoChuville/issues/1)
