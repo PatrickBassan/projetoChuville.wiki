@@ -105,28 +105,37 @@ Para a aplicação, serão priorizados os seguintes pontos:
 - Eficiência: Consultas e notificações não devem ser demoradas.
 
 ## Modelagem dos Dados
-`W.I.P.`
+### Diagrama de fluxo/atividade
+### Diagrama de Arquitetura
+### Diagrama UML
 
 ## Metodologia de Organização de Tarefas
 
 ### Board
 Para organização das tarefas do projeto, está sendo usado o Kanban Board integrado com o GitHub, ele encontra-se disponível no seguinte link:
-- https://github.com/users/PatrickBassan/projects/2/views/1
+- https://github.com/users/PatrickBassan/projects/1
 
 ### Abertura de Issues
-Antes de abrir uma issue, verifique se já não existe uma aberta para o seu problema, podendo acrescentar informações extras caso seja o caso. Para abertura de novas issues não existe um formato definido, mas recomenda-se que utilize as labels disponíveis e descreva bem o problema, assim como a plataforma em que ocorreu. As labels 'N1', 'N2', 'N3' e 'Package Number' são destinadas para uso exclusivo do gestor do projeto e não devem ser utilizadas na abertura.
+Antes de abrir uma issue, verifique se já não existe uma aberta para o seu problema, podendo acrescentar informações extras caso seja o caso. Para abertura de novas issues não existe um formato definido, mas recomenda-se que utilize as labels disponíveis e descreva bem o problema, assim como a plataforma em que ocorreu. As labels 'N1', 'N2', 'N3' e 'Pacote' são destinadas para uso exclusivo do gestor do projeto e não devem ser utilizadas na abertura.
 
 É importante também acrescentar na descrição da issue quais os critérios de aceitação para defini-la como concluída.
 
 ### Feature Driven Development
-Para entrega do projeto, foram criados 3 pacotes contendo as funcionalidades que mais agregam valor ao sistema. Abaixo estão descritos os conteúdos de cada pacote junto das datas de entrega, sendo possível também verificar através do Kanban Board, filtrando as tarefas pela label 'Pacote X', sendo X o número do pacote desejado.
+Para entrega do projeto, foram criados 3 pacotes contendo as funcionalidades que mais agregam valor ao sistema. Abaixo estão descritos os conteúdos de cada pacote junto das datas de entrega, sendo possível verificar também nas [milestones](https://github.com/PatrickBassan/projetoChuville/milestones) do projeto ou através do [Kanban Board](https://github.com/users/PatrickBassan/projects/1/views/1), filtrando as tarefas por uma das labels: Pacote 1, Pacote 2, Pacote 3.
 
-#### Pacote 1
-- 
-- Data de entrega: 29/09/2023
-#### Pacote 2
-- 
-- Data de entrega: 27/10/2023
-#### Pacote 3
-- 
+#### [Pacote 1](https://github.com/PatrickBassan/projetoChuville/milestone/1)
+- [Documentação](https://github.com/PatrickBassan/projetoChuville/issues/1)
+- [Definição do algoritmo de aprendizagem de máquina](https://github.com/PatrickBassan/projetoChuville/issues/2)
+- [Página web para consulta de predição de alagamento](https://github.com/PatrickBassan/projetoChuville/issues/3)
+- [Desenvolvimento do banco de dados](https://github.com/PatrickBassan/projetoChuville/issues/5)
+- **Data de entrega:** 01/10/2023
+#### [Pacote 2](https://github.com/PatrickBassan/projetoChuville/milestone/2)
+- [Algoritmo preditor de alagamentos](https://github.com/PatrickBassan/projetoChuville/issues/12)
+- [Integração com o Telegram Bot](https://github.com/PatrickBassan/projetoChuville/issues/11)
+- [[EPIC] Consultar as previsões de alagamento em um determinado CEP e horário](https://github.com/PatrickBassan/projetoChuville/issues/13)
+- **Data de entrega:** 01/11/2023
+#### [Pacote 3](https://github.com/PatrickBassan/projetoChuville/milestone/3)
+- [Receber notificações com a previsão de alagamento](https://github.com/PatrickBassan/projetoChuville/issues/14)
+- [Notificar irregularidades no nível do rio](https://github.com/PatrickBassan/projetoChuville/issues/8)
+- [Cancelar alertas falso-positivos](https://github.com/PatrickBassan/projetoChuville/issues/7)
 - Data de entrega: 01/12/2023
