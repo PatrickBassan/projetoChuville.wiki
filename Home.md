@@ -1,4 +1,4 @@
-# Wiki
+# Documentação
 
 ## Sumário
 1. [Motivação do Projeto](#Motivação-do-Projeto)
