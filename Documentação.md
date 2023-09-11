@@ -1,5 +1,3 @@
-# Documentação
-
 ## Sumário
 1. [Motivação do Projeto](#Motivação-do-Projeto)
 1. [Arquitetura do Projeto](#Arquitetura-do-Projeto)
