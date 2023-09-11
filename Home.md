@@ -15,7 +15,7 @@
       - [Containers](#Containers)
    - [Trade-Offs](#Trade-Offs)
 1. [Modelagem de Dados](#Modelagem-de-Dados)
-   - [Diagrama UML](#Diagrama-UML)
+   - [Diagrama ER de banco de dados](#Diagrama-ER-de-banco-de-dados)
    - [Diagrama de fluxo/atividade](#Diagrama-de-fluxo/atividade)
    - [Diagrama de Arquitetura](#Diagrama-de-Arquitetura)
 1. [Metodologia de Organização de Tarefas](#Metodologia-de-Organização-de-Tarefas)
@@ -117,9 +117,14 @@ Para a aplicação, serão priorizados os seguintes pontos:
 - Funcionalidade: Como meta foi definido um nível mínimo de acurácia de 70% para as previsões geradas pela aplicação. Para alcançar essa meta, empregaremos técnicas avançadas de aprendizagem de máquina e validação de dados. Nosso compromisso com a funcionalidade significa que os usuários podem contar com previsões confiáveis e precisas para tomar decisões informadas e seguras em relação a alagamentos.
 
 ## Modelagem dos Dados
-### Diagrama UML
-### Diagrama de fluxo/atividade
+### Diagrama ER de banco de dados
+![Diagrama ER de banco de dados](https://github.com/PatrickBassan/projetoChuville/assets/61787168/c60476b3-22c9-4742-979c-693a0db1a1d2)
+
+### Diagrama de atividade
+![Atividade Chuville](https://github.com/PatrickBassan/projetoChuville/assets/61787168/a58c5adb-1ff7-4512-8f05-28cfb29f6ff5)
+
 ### Diagrama de Arquitetura
+![arquitetura(1)](https://github.com/PatrickBassan/projetoChuville/assets/61787168/d5cbc5c1-697f-468c-a8e0-c431ceca79e7)
 
 ## Metodologia de Organização de Tarefas
 
