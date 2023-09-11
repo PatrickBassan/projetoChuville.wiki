@@ -1,1 +1,27 @@
-a
+# Guia de Contribuição
+
+## Sumário
+1. [Motivação do Projeto](#Motivação-do-Projeto)
+1. [Arquitetura do Projeto](#Arquitetura-do-Projeto)
+   - [Objetivo](#Objetivo)
+   - [Escopo](#Escopo)
+   - [Requisitos](#Requisitos)
+      - [Requisitos Funcionais](#Requisitos-Funcionais)
+      - [Requisitos Não-Funcionais](#Requisitos-Não-Funcionais)
+   - [Contexto](#Contexto)
+   - [Restrições](#Restrições)
+   - [Diagrama C4](#Diagrama-C4)
+      - [Geral](#Geral)
+      - [Containers](#Containers)
+   - [Trade-Offs](#Trade-Offs)
+1. [Modelagem de Dados](#Modelagem-de-Dados)
+   - [Diagrama ER de banco de dados](#Diagrama-ER-de-banco-de-dados)
+   - [Diagrama de fluxo/atividade](#Diagrama-de-fluxo/atividade)
+   - [Diagrama de Arquitetura](#Diagrama-de-Arquitetura)
+1. [Metodologia de Organização de Tarefas](#Metodologia-de-Organização-de-Tarefas)
+   - [Kanban Board](#Kanban-Board)
+   - [Abertura de Issues](#Abertura-de-Issues)
+   - [Feature Driven Development](#Feature-Driven-Development)
+      - [Pacote 1](#Pacote-1)
+      - [Pacote 2](#Pacote-2)
+      - [Pacote 3](#Pacote-3)
