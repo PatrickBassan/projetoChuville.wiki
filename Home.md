@@ -159,4 +159,4 @@ Para a entrega deste projeto, o trabalho foi organizado em três pacotes distint
 - [Receber notificações com a previsão de alagamento](https://github.com/PatrickBassan/projetoChuville/issues/14)
 - [Notificar irregularidades no nível do rio](https://github.com/PatrickBassan/projetoChuville/issues/8)
 - [Cancelar alertas falso-positivos](https://github.com/PatrickBassan/projetoChuville/issues/7)
-- Data de entrega: 01/12/2023
+- **Data de entrega:** 01/12/2023
