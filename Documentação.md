@@ -50,10 +50,11 @@ Essas medidas visam fornecer uma previsão mais precisa e acessível sobre alaga
 #### Requisitos funcionais
 - O sistema deve realizar a medição do nível da água do rio;
 - O sistema deve buscar dados atmosféricos;
-- O sistema deve permitir armazenar os seguintes dados: nível de água, data e hora da medição, precipitação de chuva em um servidor na rede;
 - O sistema deve monitorar o nível de água do rio e notificar irregularidades;
 - O sistema tem que realizar a predição diária de probabilidade de alagamento;
 - O sistema tem que notificar a probabilidade do alagamento;
+- O sistema deve permitir a disparada de alertas sob medida;
+- O sistema deve permitir o cancelamento de previsões falso-positivas;
 - Dado um horário e CEP, o sistema deve permitir a consulta de probabilidade de alagamento.
 
 #### Requisitos não-funcionais
