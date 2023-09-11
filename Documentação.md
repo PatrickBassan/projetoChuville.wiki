@@ -14,7 +14,7 @@
    - [Trade-Offs](#Trade-Offs)
 1. [Modelagem de Dados](#Modelagem-de-Dados)
    - [Diagrama ER de banco de dados](#Diagrama-ER-de-banco-de-dados)
-   - [Diagrama de fluxo/atividade](#Diagrama-de-fluxo/atividade)
+   - [Diagrama de atividade](#Diagrama-de-atividade)
    - [Diagrama de Arquitetura](#Diagrama-de-Arquitetura)
 1. [Metodologia de Organização de Tarefas](#Metodologia-de-Organização-de-Tarefas)
    - [Kanban Board](#Kanban-Board)
@@ -117,7 +117,8 @@ Para a aplicação, serão priorizados os seguintes pontos:
 
 ## Modelagem dos Dados
 ### Diagrama ER de banco de dados
-![Diagrama ER de banco de dados](https://github.com/PatrickBassan/projetoChuville/assets/61787168/c60476b3-22c9-4742-979c-693a0db1a1d2)
+![Diagrama ER de banco de dados(1)](https://github.com/PatrickBassan/projetoChuville/assets/61787168/e0add2f2-2c42-4ba1-8b71-21c110bc84b0)
+
 
 ### Diagrama de atividade
 ![Atividade Chuville](https://github.com/PatrickBassan/projetoChuville/assets/61787168/a58c5adb-1ff7-4512-8f05-28cfb29f6ff5)
