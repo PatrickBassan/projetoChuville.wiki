@@ -110,9 +110,9 @@ Não faz parte do projeto:
 
 ### Trade-Offs
 Para a aplicação, serão priorizados os seguintes pontos:
-- Confiabilidade: Implementaremos procedimentos para garantir que o sistema produza previsões consistentes e alinhadas com a realidade. Além disso, a capacidade de cancelar previsões e enviar alertas personalizados será um recurso importante para garantir a confiabilidade. 
-- Usabilidade: Dado o amplo público-alvo da aplicação, tornaremos a experiência do usuário o mais intuitiva e descomplicada possível. A interface será projetada de maneira a permitir que qualquer pessoa, independentemente do seu nível de habilidade tecnológica, possa utilizá-la com facilidade.
-- Funcionalidade: Como meta foi definido um nível mínimo de acurácia de 70% para as previsões geradas pela aplicação. Para alcançar essa meta, empregaremos técnicas avançadas de aprendizagem de máquina e validação de dados. Nosso compromisso com a funcionalidade significa que os usuários podem contar com previsões confiáveis e precisas para tomar decisões informadas e seguras em relação a alagamentos.
+- Confiabilidade: Serão implementados procedimentos para garantir que o sistema produza previsões consistentes e alinhadas com a realidade. Além disso, a capacidade de cancelar previsões e enviar alertas personalizados será um recurso importante para garantir a confiabilidade. 
+- Usabilidade: Dado o amplo público-alvo da aplicação, a experiência do usuário deve ser o mais intuitiva e descomplicada possível. A interface será projetada de maneira a permitir que qualquer pessoa, independentemente do seu nível de habilidade tecnológica, possa utilizá-la com facilidade.
+- Funcionalidade: Como meta foi definido um nível mínimo de acurácia de 70% para as previsões geradas pela aplicação. Para alcançar essa meta, serão empregadas técnicas avançadas de aprendizagem de máquina e validação de dados. Com um compromisso com a funcionalidade significa que os usuários podem contar com previsões confiáveis e precisas para tomar decisões informadas e seguras em relação a alagamentos.
 
 ## Modelagem dos Dados
 ### Diagrama ER de banco de dados
