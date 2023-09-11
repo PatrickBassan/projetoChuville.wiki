@@ -41,7 +41,7 @@ Inicialmente, com o uso de uma placa Arduino em conjunto com sensores de profund
 
 Todos esses dados serão cuidadosamente processados e aplicados em técnicas de aprendizagem de máquina, com o objetivo de calcular de forma precisa a probabilidade de ocorrerem alagamentos em determinados momentos.
 
-Para fornecer acesso fácil às previsões, será fornecido uma página web que permitirá aos usuários consultar as previsões para horários específicos com base no código de endereçamento postal (CEP) de sua localização. Além disso, disponibilizaremos um aplicativo Telegram que enviará notificações em tempo real aos usuários, mantendo-os informados sobre as condições e riscos de alagamento em suas áreas.
+Para fornecer acesso fácil às previsões, será fornecido uma página web que permitirá aos usuários consultar as previsões para horários específicos com base no código de endereçamento postal (CEP) de sua localização. Além disso, disponibilizaremos um bot no aplicativo Telegram que enviará notificações em tempo real aos usuários, mantendo-os informados sobre as condições e riscos de alagamento em suas áreas.
 
 Essas medidas visam fornecer uma previsão mais precisa e acessível sobre alagamentos, ajudando a comunidade a se preparar de forma eficaz e, assim, reduzir os impactos negativos desses eventos.
 
