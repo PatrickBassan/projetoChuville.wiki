@@ -57,7 +57,7 @@ Antes de enviar um PR, por favor, confirme se você está atribuído à tarefa e
 - Se um problema relevante já existir, discuta sobre ele nos comentários da issue e peça para ser atribuído a si mesmo no GitHub.
 - Se nenhuma issue relevante existir, abra uma nova (lembre de seguir as indicações da [wiki](https://github.com/PatrickBassan/projetoChuville/wiki/Documenta%C3%A7%C3%A3o#Abertura-de-Issues)) e solicite para ser atribuído a si mesmo no GitHub.
 
-Prossiga com um PR somente depois de ser atribuído. Na descrição do mesmo, inclua uma breve descrição do escopo da alteração, o impacto, um roteiro de testes quando aplicável e critérios de aceitação. Clique aqui para verificar um modelo para a descrição.
+Prossiga com um PR somente depois de ser atribuído. Na descrição do mesmo, inclua uma breve descrição do escopo da alteração, o impacto, um roteiro de testes quando aplicável e critérios de aceitação. [Aqui](https://github.com/PatrickBassan/projetoChuville/blob/main/Modelo_PR.md) disponibilizo um modelo a descrição de Pull Requests.
 
 ### Regras estáticas de código
 Busque utilizar dos conceitos do Clean Code, principalmente a respeito das regras de:
