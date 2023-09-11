@@ -130,9 +130,9 @@ Para a aplicação, serão priorizados os seguintes pontos:
 Para organização das tarefas do projeto, está sendo utilizado o Kanban Board integrado com o GitHub, ele encontra-se disponível no seguinte link:
 - https://github.com/users/PatrickBassan/projects/1
 
-No board é possível visualizar os cards de cada tarefa e seu respetivo título. Clicando sobre o mesmo é possível verificar a descrição da tarefa, com seus critérios de aceitação e histórias de usuário quando aplicável. As tarefas também possuem labels para identificar de qual entrega fazem parte. 
+No board é possível visualizar os cards de cada tarefa e seu respectivo título. Clicando sobre o mesmo é possível verificar a descrição da tarefa, com seus critérios de aceitação e histórias de usuário quando aplicável. As tarefas também possuem labels para identificar de qual entrega fazem parte. 
 
-As labels N1, N2 e N3 são utilizadas para avaliação do PAC. Enquanto as labels Pacote 1, Pacote 2 e Pacote 3 servem para avaliação do portfólio.
+As labels N1, N2 e N3 são utilizadas para avaliação do PAC. Enquanto as labels Pacote 1, Pacote 2 e Pacote 3 identificam de qual pacote a tarefa faz parte e servem para avaliação do portfólio.
 
 ### Abertura de Issues
 Antes de criar uma nova issue, por favor, verifique se já existe uma semelhante em aberto para seu problema. Caso você tenha informações adicionais relevantes a serem incluídas, sinta-se à vontade para complementar a solicitação existente.
