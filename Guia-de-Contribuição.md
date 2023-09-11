@@ -55,7 +55,7 @@ git commit -m "Issue-1: Criando testes unitários"
 Antes de enviar um PR, por favor, confirme se você está atribuído à tarefa em uma issue no GitHub.
 
 - Se um problema relevante já existir, discuta sobre ele nos comentários da issue e peça para ser atribuído a si mesmo no GitHub.
-- Se nenhuma issue relevante existir, abra uma nova e solicite para ser atribuído a si mesmo no GitHub.
+- Se nenhuma issue relevante existir, abra uma nova (lembre de seguir as indicações da [wiki](https://github.com/PatrickBassan/projetoChuville/wiki/Documenta%C3%A7%C3%A3o#Abertura-de-Issues)) e solicite para ser atribuído a si mesmo no GitHub.
 
 Prossiga com um PR somente depois de ser atribuído. Na descrição do mesmo, inclua uma breve descrição do escopo da alteração, o impacto, um roteiro de testes quando aplicável e critérios de aceitação. Clique aqui para verificar um modelo para a descrição.
 
