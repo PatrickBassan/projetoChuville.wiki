@@ -5,6 +5,7 @@
     - [Regras para Pull Request](#Regras-para-Pull-Request)
     - [Regras estáticas de código](#Regras-estáticas-de-código)
     - [Padrão de testes](#Padrão-de-testes)
+    - [Sonar Cloud](#Sonar-Cloud)
     - [Troubleshooting](#Troubleshooting)
 
 ## Regras de Desenvolvimento
@@ -78,6 +79,9 @@ Leia o seguinte artigo caso deseje se aprofundar mais nos conceitos: [Clean Code
 
 ### Padrão de testes
 Todas alterações de código devem possuir testes unitários caso aplicável. É exigido uma cobertura de pelo menos 70% do código.
+
+### Sonar Cloud
+https://sonarcloud.io/project/overview?id=PatrickBassan_projetoChuville
 
 ### Troubleshooting
 `WIP`
