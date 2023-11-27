@@ -163,7 +163,8 @@ Para a entrega deste projeto, foi acordado a entrega de três pacotes distintos,
 - **Data de entrega:** 01/11/2023
 #### [Pacote 3](https://github.com/PatrickBassan/projetoChuville/milestone/3)
 - [Receber notificações com a previsão de alagamento](https://github.com/PatrickBassan/projetoChuville/issues/14)
-- [Notificar irregularidades no nível do rio](https://github.com/PatrickBassan/projetoChuville/issues/8)
+- [Incluir/Editar previsões manualmente](https://github.com/PatrickBassan/projetoChuville/issues/22)
+- [Criar barra de navegação para as páginas de consulta e gestão](https://github.com/PatrickBassan/projetoChuville/issues/26)
 - [Cancelar alertas falso-positivos](https://github.com/PatrickBassan/projetoChuville/issues/7)
 - **Data de entrega:** 27/11/2023
 
