@@ -23,6 +23,7 @@
       - [Pacote 1](#Pacote-1)
       - [Pacote 2](#Pacote-2)
       - [Pacote 3](#Pacote-3)
+1. [Monitoramento da Aplicação](#Monitoramento-da-Aplicação)
 
 ## Motivação do Projeto
 Atualmente, a cidade de Joinville enfrenta um desafio significativo relacionado a alagamentos provocados por chuvas intensas. Esses incidentes não apenas bloqueiam o acesso às ruas, causando sérios transtornos na mobilidade da população, mas também invadem residências, resultando em danos materiais consideráveis.
@@ -169,3 +170,15 @@ Para a entrega deste projeto, foi acordado a entrega de três pacotes distintos,
 - **Data de entrega:** 27/11/2023
 
 Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão trabalhadas, para isso temos o seguinte Roadmap.
+
+### Monitoramento da Aplicação
+Para monitoramento do status da aplicação são utilizados dois serviços diferentes:
+- BetterStack -> para monitorar o frontend da aplicação
+
+![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/37c25c8d-2794-422b-8c7c-bf54be71c744)
+
+- Heroku -> Métricas do próprio host permitem monitorar tempo de resposta, uso de hardware, etc do backend:
+
+![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/6308d321-2ccf-4f75-81ec-864cf6a0abb5)
+![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/51579033-acb3-4215-b711-7bcd46e9212b)
+
