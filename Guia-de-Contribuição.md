@@ -14,16 +14,11 @@ Primeiramente, obrigado por considerar contribuir para este projeto. 😄
 Antes de contribuir, peço que leia as seguintes regras com atenção. Caso possua alguma dúvida ou sugestões utiliza o canal de [discussões](https://github.com/PatrickBassan/projetoChuville/discussions).
 
 ### Fluxo de desenvolvimento
-O projeto utiliza um fluxo simplificado do gitflow, no qual temos apenas as branchs main e dev.
-- Branch main: Sempre está em deploy.
-- Branch dev: Branch de desenvolvimento, todos as branches devem ser criadas a partir dela, tendo os PR direcionados para a mesma. Ao final da entrega de um Pacote é feito o merge da dev com a main.
+O projeto utiliza um fluxo simples, no qual temos apenas a branch main, que sempre está em deploy. E as branchs de desenvolvimento para adição de features e correções de bugs. As branchs de desenvolvimento devem ser criadas a partir da main, e serem nomeador seguindo este padrão: "Issue-" junto do número da issue em questão.
 
-O nome de uma branch criada a partir da dev, deve utilizar o termo "Issue-" junto do número da issue em questão.
-
-Exemplos de uso:
+Exemplos de uso considerando a Issue-1:
 ```
-# Criando uma nova branch a partir da dev
-git checkout dev
+# Criando uma nova branch a partir da main
 git pull
 git checkout -b Issue-1
 git push Issue-1
@@ -33,16 +28,16 @@ git push Issue-1
 # Realizando alguns commits
 git commit -m "Issue-1: Hotfix1"
 git commit -m "Issue-1: Hotfix2"
-git push my_branch
+git push Issue-1
 ```
 
 ```
 # Recuperando alterações da dev quando necessário
-git checkout dev
+git checkout main
 git pull
-git checkout my_branch
-git rebase dev
-git push -f my_branch
+git checkout Issue-1
+git rebase main
+git push -f Issue-1
 ```
 
 ### Regras para Commit
