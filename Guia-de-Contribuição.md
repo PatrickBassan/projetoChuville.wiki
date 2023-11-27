@@ -6,7 +6,6 @@
     - [Regras estáticas de código](#Regras-estáticas-de-código)
     - [Padrão de testes](#Padrão-de-testes)
     - [Sonar Cloud](#Sonar-Cloud)
-    - [Troubleshooting](#Troubleshooting)
 
 ## Regras de Desenvolvimento
 Primeiramente, obrigado por considerar contribuir para este projeto. 😄
