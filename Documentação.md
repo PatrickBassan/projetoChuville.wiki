@@ -172,7 +172,7 @@ Para a entrega deste projeto, foi acordado a entrega de três pacotes distintos,
 
 Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão trabalhadas, para isso temos o Roadmap abaixo.
 
-### Rodamap
+### Roadmap
 #### [Pacote 4](https://github.com/PatrickBassan/projetoChuville/milestone/4)
 - [Redução do número de Issues no Sonar](https://github.com/PatrickBassan/projetoChuville/issues/27)
 - [Autenticação de usuário](https://github.com/PatrickBassan/projetoChuville/issues/6)
