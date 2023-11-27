@@ -169,7 +169,15 @@ Para a entrega deste projeto, foi acordado a entrega de três pacotes distintos,
 - [Cancelar alertas falso-positivos](https://github.com/PatrickBassan/projetoChuville/issues/7)
 - **Data de entrega:** 27/11/2023
 
-Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão trabalhadas, para isso temos o seguinte Roadmap.
+Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão trabalhadas, para isso temos o Roadmap abaixo.
+
+### Rodamap
+#### [Pacote 4](https://github.com/PatrickBassan/projetoChuville/milestone/4)
+- [Redução do número de Issues no Sonar](https://github.com/PatrickBassan/projetoChuville/issues/27)
+- [Autenticação de usuário](https://github.com/PatrickBassan/projetoChuville/issues/6)
+- [Notificar irregularidades no nível do rio](https://github.com/PatrickBassan/projetoChuville/issues/8)
+- [Integração do arduino na predição](https://github.com/PatrickBassan/projetoChuville/issues/21)
+- **Data de entrega:** 30/01/2024
 
 ### Monitoramento da Aplicação
 Para monitoramento do status da aplicação são utilizados dois serviços diferentes:
