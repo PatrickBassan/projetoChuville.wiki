@@ -41,9 +41,11 @@ Inicialmente, com o uso de uma placa Arduino em conjunto com sensores de profund
 
 Todos esses dados serão cuidadosamente processados e aplicados em técnicas de aprendizagem de máquina, com o objetivo de calcular de forma precisa a probabilidade de ocorrerem alagamentos em determinados momentos.
 
-Para fornecer acesso fácil às previsões, será fornecido uma página web que permitirá aos usuários consultar as previsões para horários específicos com base no código de endereçamento postal (CEP) de sua localização. Além disso, disponibilizaremos um bot no aplicativo Telegram que enviará notificações em tempo real aos usuários, mantendo-os informados sobre as condições e riscos de alagamento em suas áreas.
+Para fornecer acesso fácil às previsões, será fornecido uma página web que permitirá aos usuários consultar as previsões para horários específicos com base no código de endereçamento postal (CEP) de sua localização. Além disso, disponibilizaremos um bot no aplicativo Telegram que enviará notificações em tempo real aos usuários, mantendo-os informados sobre as condições e riscos de alagamento em suas áreas, assim como possibilitando a consulta de previsões.
 
 Essas medidas visam fornecer uma previsão mais precisa e acessível sobre alagamentos, ajudando a comunidade a se preparar de forma eficaz e, assim, reduzir os impactos negativos desses eventos.
+
+Para controle de previsões falso-positivas, será possível manipuar as mesmas através do menu de gestão da página web. Esse o qual oferece a possibilidade de inserir e editar previsões, assim como excluir.
 
 ### Requisitos
 
@@ -55,7 +57,7 @@ Essas medidas visam fornecer uma previsão mais precisa e acessível sobre alaga
 - O sistema tem que notificar a probabilidade do alagamento;
 - O sistema deve permitir a disparada de alertas sob medida;
 - O sistema deve permitir o cancelamento de previsões falso-positivas;
-- Dado um horário e CEP, o sistema deve permitir a consulta de probabilidade de alagamento.
+- Dado um período do dia e CEP, o sistema deve permitir a consulta de probabilidade de alagamento.
 
 #### Requisitos não-funcionais
 - O sistema deve rodar em plataforma web, com responsividade para mobile e tablet;
@@ -91,7 +93,7 @@ Essas medidas visam fornecer uma previsão mais precisa e acessível sobre alaga
   </tr>
   <tr>
     <th>Plataforma</th>
-    <td>Plataforma web com responsividade para mobile e tablet, assim notificações via Telegram.</td>
+    <td>Plataforma web com responsividade para mobile e tablet, assim como notificações via Telegram.</td>
   </tr>
 </table>
 
@@ -106,7 +108,7 @@ Não faz parte do projeto:
 ![c4-1](https://github.com/PatrickBassan/projetoChuville/assets/61787168/e8a5813c-5dc3-4f27-85b6-e992e9d56d10)
 
 #### Containers
-![c4-2](https://github.com/PatrickBassan/projetoChuville/assets/61787168/6a098c36-ece8-4455-8f0e-4cfbc93bfa42)
+![266801681-6a098c36-ece8-4455-8f0e-4cfbc93bfa42](https://github.com/PatrickBassan/projetoChuville/assets/61787168/05197d33-1bcf-4051-bd7a-4b2e7150bf1f)
 
 
 ### Trade-Offs
@@ -117,7 +119,7 @@ Para a aplicação, serão priorizados os seguintes pontos:
 
 ## Modelagem dos Dados
 ### Diagrama ER de banco de dados
-![Diagrama ER de banco de dados(1)](https://github.com/PatrickBassan/projetoChuville/assets/61787168/e0add2f2-2c42-4ba1-8b71-21c110bc84b0)
+![267172423-e0add2f2-2c42-4ba1-8b71-21c110bc84b0](https://github.com/PatrickBassan/projetoChuville/assets/61787168/dee4e3c7-338f-4fb4-9828-c82123ef014e)
 
 
 ### Diagrama de atividade
@@ -146,7 +148,7 @@ Por favor, evite o uso das etiquetas 'N1', 'N2', 'N3' e 'Pacote', uma vez que s�
 Além disso, é fundamental que você inclua na descrição da solicitação os critérios de aceitação específicos que definirão quando ela será considerada concluída. Isso garantirá uma compreensão clara das expectativas e ajudará na avaliação adequada do progresso e da conclusão do trabalho.
 
 ### Feature Driven Development
-Para a entrega deste projeto, o trabalho foi organizado em três pacotes distintos, cada um contendo as funcionalidades que proporcionam o maior valor ao sistema. A seguir, apresento os detalhes de cada um desses pacotes, juntamente com suas datas previstas de entrega. Você também pode acompanhar o progresso do projeto nas [milestones](https://github.com/PatrickBassan/projetoChuville/milestones) ou utilizar o [Kanban Board](https://github.com/users/PatrickBassan/projects/1/views/1), filtrando as tarefas com base nas etiquetas: "Pacote 1", "Pacote 2" e "Pacote 3".
+Para a entrega deste projeto, foi acordado a entrega de três pacotes distintos, cada um contendo as funcionalidades que proporcionam o maior valor ao sistema. A seguir, apresento os detalhes de cada um desses pacotes, juntamente com suas datas previstas de entrega. Você também pode acompanhar o progresso do projeto nas [milestones](https://github.com/PatrickBassan/projetoChuville/milestones) ou utilizar o [Kanban Board](https://github.com/users/PatrickBassan/projects/1/views/1), filtrando as tarefas com base nas etiquetas: "Pacote 1", "Pacote 2" e "Pacote 3".
 
 #### [Pacote 1](https://github.com/PatrickBassan/projetoChuville/milestone/1)
 - [Documentação](https://github.com/PatrickBassan/projetoChuville/issues/1)
@@ -163,4 +165,6 @@ Para a entrega deste projeto, o trabalho foi organizado em três pacotes distint
 - [Receber notificações com a previsão de alagamento](https://github.com/PatrickBassan/projetoChuville/issues/14)
 - [Notificar irregularidades no nível do rio](https://github.com/PatrickBassan/projetoChuville/issues/8)
 - [Cancelar alertas falso-positivos](https://github.com/PatrickBassan/projetoChuville/issues/7)
-- **Data de entrega:** 01/12/2023
+- **Data de entrega:** 27/11/2023
+
+Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão trabalhadas, para isso temos o seguinte Roadmap.
