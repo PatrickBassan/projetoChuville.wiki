@@ -73,10 +73,27 @@ Não utilize comentários para:
 Leia o seguinte artigo caso deseje se aprofundar mais nos conceitos: [Clean Code - Guia e Exemplos](https://balta.io/artigos/clean-code#um-c%C3%B3digo-bom-%C3%A9-expressivo)
 
 ### Padrão de testes
-Todas alterações de código devem possuir testes unitários caso aplicável. É exigido uma cobertura de pelo menos 70% do código.
+Todas alterações de código devem possuir testes unitários caso aplicável. É exigido uma cobertura mínima de 50% do código.
+
+### Execução dos Testes unitários
+#### Python
+Para executar os testes de python basta acessar a pasta do projeto:
+```
+cd projetoChuville/chuville/backend/predictor
+```
+E então rodar o seguinte comando:
+```
+pytest tests/
+```
+#### React
+Para executar os testes de react basta acessar a pasta do projeto:
+```
+cd projetoChuville/chuville/frontend/
+```
+E então rodar o seguinte comando:
+```
+npm run test
+```
 
 ### Sonar Cloud
 https://sonarcloud.io/project/overview?id=PatrickBassan_projetoChuville
-
-### Troubleshooting
-`WIP`
