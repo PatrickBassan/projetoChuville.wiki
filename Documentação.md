@@ -181,13 +181,13 @@ Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão 
 - **Data de entrega:** 30/01/2024
 
 ### Monitoramento da Aplicação
-Para monitoramento do status da aplicação são utilizados dois serviços diferentes:
-- BetterStack -> para monitorar o frontend da aplicação
+Para monitoramento do status da aplicação são utilizados dois serviços diferentes, BetterStack e Herokou. O acesso dessas ferramentas é privada, o que impossibilita o compartilhamento de um link, portanto segue anexo uma breve descrição junto de evidências do uso:
+- BetterStack -> possibilita acompanhar tempo de disponibilidade da página web e notifica quando ocorrem quedas ou outros problemas.
 
 ![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/ebe56e77-7328-477a-a55f-096111355557)
 
 
-- Heroku -> Métricas do próprio host permitem monitorar tempo de resposta, uso de hardware, etc do backend:
+- Heroku -> Métricas do próprio host do backend, permitem monitorar tempo de resposta, uso de memória, eventos disparados, entre outros pontos.
 
 ![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/6308d321-2ccf-4f75-81ec-864cf6a0abb5)
 ![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/51579033-acb3-4215-b711-7bcd46e9212b)
