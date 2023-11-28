@@ -14,6 +14,9 @@
 1. Clique na lupa para efetuar a pesquisa
 ## Como usar o bot do telegram
 1. No telegram, procure por ChuvilleBot (com um avatar rosa)
+
+![image](https://github.com/PatrickBassan/projetoChuville/assets/61787168/6c38b92a-d7eb-4b13-8e33-e4da5e5bc020)
+
 1. Selecione o bot e clique no botão /start
 1. Escolha uma das opções exibidas, caso elas não sejam exibidas automaticamente, no campo de digitação, basta clicar no primeiro icone das opções que ficam do lado direito
 1. Para consultar previsões, digite em uma única mensagem o CEP usando o traço, data seguindo o formato dd/mm/yyyy e código do período conforme tabela exbida pelo bot. Os dados devem ser separados por vírgula, por exemplo: `89220-070,20/11/2023,1`
@@ -34,3 +37,12 @@
 1. No canto superior direito, clique em Gestão
 1. Clique no icone de lixeira próximo a predição que deseja excluir
 
+## Demonstrações
+#### Página de Consulta de previsões
+![chuville-consulta](https://github.com/PatrickBassan/projetoChuville/assets/61787168/951ef132-201f-46e2-9d7e-d382d7ba9901)
+
+#### Página de gestão das previsões
+![chuville-grid](https://github.com/PatrickBassan/projetoChuville/assets/61787168/4c040181-3954-4cde-9d9b-981ffe411c9c)
+
+#### Bot do telegram
+![chuville-bot](https://github.com/PatrickBassan/projetoChuville/assets/61787168/4925e62c-26bb-48d1-ad9b-3fcbf690c280)
