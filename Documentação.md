@@ -180,6 +180,7 @@ Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão 
 - [Integração do arduino na predição](https://github.com/PatrickBassan/projetoChuville/issues/21)
 - **Data de entrega:** 30/01/2024
 
+#### Pacote 5
 - [Autenticação de usuário](https://github.com/PatrickBassan/projetoChuville/issues/6)
 - [Melhorias no modelo preditor](https://github.com/PatrickBassan/projetoChuville/issues/29)
 - **Data de entrega:** Indefinida
