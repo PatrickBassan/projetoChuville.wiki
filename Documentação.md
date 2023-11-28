@@ -175,10 +175,14 @@ Existem outros Issues e Pacotes que não fazem parte da entrega, mas que serão 
 ### Roadmap
 #### [Pacote 4](https://github.com/PatrickBassan/projetoChuville/milestone/4)
 - [Redução do número de Issues no Sonar](https://github.com/PatrickBassan/projetoChuville/issues/27)
-- [Autenticação de usuário](https://github.com/PatrickBassan/projetoChuville/issues/6)
+- [Paginar a grid](https://github.com/PatrickBassan/projetoChuville/issues/30)
 - [Notificar irregularidades no nível do rio](https://github.com/PatrickBassan/projetoChuville/issues/8)
 - [Integração do arduino na predição](https://github.com/PatrickBassan/projetoChuville/issues/21)
 - **Data de entrega:** 30/01/2024
+
+- [Autenticação de usuário](https://github.com/PatrickBassan/projetoChuville/issues/6)
+- [Melhorias no modelo preditor](https://github.com/PatrickBassan/projetoChuville/issues/29)
+- **Data de entrega:** Indefinida
 
 ### Monitoramento da Aplicação
 Para monitoramento do status da aplicação são utilizados dois serviços diferentes, BetterStack e Herokou. O acesso dessas ferramentas é privada, o que impossibilita o compartilhamento de um link, portanto segue anexo uma breve descrição junto de evidências do uso:
