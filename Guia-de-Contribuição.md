@@ -82,7 +82,7 @@ cd projetoChuville/chuville/backend/predictor
 ```
 E então rodar o seguinte comando:
 ```
-pytest tests/
+python -m unittest discover tests
 ```
 #### React
 Para executar os testes de react basta acessar a pasta do projeto:
